@@ -1,0 +1,125 @@
+ Foodie - Food Delivery App
+
+ About Foodie
+
+Foodie is an online food delivery platform that allows customers to order food from nearby restaurants. Customers can browse restaurants, place orders, pay online, and track deliveries.
+
+---
+
+ User Types
+
+ Customer
+
+Customers can:
+
+ Create an account
+ Search restaurants
+ View menus
+ Add food to cart
+ Place orders
+ Make payments
+ Track orders
+ View order history
+
+ Restaurant
+
+Restaurants can:
+
+ Manage menu items
+ Accept or reject orders
+ Update food availability
+ View received orders
+
+ Delivery Partner
+
+Delivery partners can:
+
+ Accept delivery requests
+ Pick up food
+ Deliver orders
+ Update delivery status
+
+---
+
+ Main Features
+
+ Restaurant Search
+
+Customers can search restaurants by:
+
+ Name
+ Cuisine
+ Rating
+
+ Cart
+
+Customers can:
+
+ Add items
+ Remove items
+ Update quantity
+
+ Payments
+
+Supported payment methods:
+
+ UPI
+ Credit Card
+ Debit Card
+ Cash on Delivery
+
+ Order Tracking
+
+Order statuses:
+
+ Order Placed
+ Preparing
+ Picked Up
+ On the Way
+ Delivered
+
+---
+
+ Delivery Policy
+
+ Standard delivery time is 30–45 minutes.
+ Delivery is available within 10 km of the restaurant.
+ Delivery charges start at ₹30 and increase based on distance.
+
+---
+
+ Cancellation Policy
+
+ Customers can cancel an order before food preparation starts for a full refund.
+ Once preparation begins, orders cannot be cancelled.
+
+---
+
+ Customer Support
+
+Customers can contact support through:
+
+ Live Chat
+ Email
+ Phone
+
+Support is available 24×7.
+
+---
+
+ Frequently Asked Questions
+
+Q: How do I place an order?
+A: Select a restaurant, add food items to your cart, complete the payment, and confirm your order.
+
+Q: What payment methods are available?
+A: UPI, Credit Card, Debit Card, and Cash on Delivery.
+
+Q: How long does delivery take?
+A: Most orders are delivered within 30 to 45 minutes.
+
+Q: Can I cancel my order?
+A: Yes, but only before the restaurant starts preparing the food.
+
+Q: How can I contact customer support?
+A: You can reach us through Live Chat, Email, or Phone.
